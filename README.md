@@ -74,7 +74,6 @@ Local shops, cafÃ©s, restaurants, and home businesses lack agency budgets and 
 
 - Live Website: https://marketmate-zeta.vercel.app/
 - Repository: https://github.com/mohdomar1/marketmate
-- Original Developer: dontanish888-oss
 - Hosting: Vercel
 - Storage: Browser localStorage
 - Production dependency audit: 0 known vulnerabilities
