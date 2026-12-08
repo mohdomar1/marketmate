@@ -1,18 +1,18 @@
-# MarketMate AI
+﻿# MarketMate AI
 
-**Smart Marketing Assistant for Small Businesses** — an interactive, monochrome Executive Growth workspace built with Golden Ratio ($\phi = 1.618$) layout proportions and `localStorage` persistence.
+**Smart Marketing Assistant for Small Businesses** â€” an interactive, monochrome Executive Growth workspace built with Golden Ratio ($\phi = 1.618$) layout proportions and `localStorage` persistence.
 
-**Live Demo:** https://marketmate-ai-rose.vercel.app/
+**Live Demo:** https://marketmate-zeta.vercel.app/
 
 ---
 
 ## Problem Statement
 
-Local shops, cafés, restaurants, and home businesses lack agency budgets and dedicated marketing expertise to promote products, understand local customer groups, and run consistent weekly campaigns. Existing enterprise suites are expensive and packed with jargon.
+Local shops, cafÃ©s, restaurants, and home businesses lack agency budgets and dedicated marketing expertise to promote products, understand local customer groups, and run consistent weekly campaigns. Existing enterprise suites are expensive and packed with jargon.
 
 ## Solution
 
-**MarketMate AI** gives non-technical small business owners one plain-English workspace to manage their shop profile, generate platform-ready posts and counter offers with the Google Gemini API (with instant deterministic fallback so demos never break), understand customer segments, and track a 7-day execution checklist. It ships pre-loaded with **Brew & Bloom Café** demo data so every screen works immediately.
+**MarketMate AI** gives non-technical small business owners one plain-English workspace to manage their shop profile, generate platform-ready posts and counter offers with the Google Gemini API (with instant deterministic fallback so demos never break), understand customer segments, and track a 7-day execution checklist. It ships pre-loaded with **Brew & Bloom CafÃ©** demo data so every screen works immediately.
 
 ---
 
@@ -20,7 +20,7 @@ Local shops, cafés, restaurants, and home businesses lack agency budgets and de
 
 | Route | Page | Key Capabilities |
 | :--- | :--- | :--- |
-| `/` | **Landing & Auth** | Hero preview (`1.618:1`), 4-card Features grid, 3-step How It Works, Competitor Comparison table, Pricing tiers (`Starter Free` vs `Growth Pro ₹299/mo`), Sign Up / Login modal, and one-click **Try Live Demo**. |
+| `/` | **Landing & Auth** | Hero preview (`1.618:1`), 4-card Features grid, 3-step How It Works, Competitor Comparison table, Pricing tiers (`Starter Free` vs `Growth Pro â‚¹299/mo`), Sign Up / Login modal, and one-click **Try Live Demo**. |
 | `/dashboard` | **Dashboard** | 4 KPI cards (`Total Reach`, `Clicks`, `Conversions`, `Est. ROI`), `61.8%` Recharts bar+line engagement chart (`7 Days` / `30 Days`), and `38.2%` **AI Improvement Suggestions** with refreshable recommendations. |
 | `/profile` | **Business Profile** | `61.8%` editable Business Details form (`Name`, `Category`, `Location`, `Brand Voice`) synced across the app + `38.2%` Products & Menu manager (`Add` / `Delete`) synced to Content Studio. |
 | `/studio` | **AI Content Studio** | `38.2%` Campaign Settings (synced Product dropdown, `Instagram` / `WhatsApp` / `Facebook` pills, Content Type) + `61.8%` editable Caption/hashtags and Recommended Discount Offer powered by Google Gemini API with safe fallback. |
@@ -47,7 +47,7 @@ Local shops, cafés, restaurants, and home businesses lack agency budgets and de
    npm install
    ```
 
-2. **Optional — Enable live Google Gemini copy generation:**
+2. **Optional â€” Enable live Google Gemini copy generation:**
    Copy `.env.example` to `.env` and set your API key:
    ```env
    VITE_GEMINI_API_KEY=your_key_here
@@ -68,3 +68,18 @@ Local shops, cafés, restaurants, and home businesses lack agency budgets and de
    ```bash
    npm run build
    ```
+
+
+## Deployment and Source Attribution
+
+- Live Website: https://marketmate-zeta.vercel.app/
+- Repository: https://github.com/mohdomar1/marketmate
+- Original Source: https://github.com/dontanish888-oss/marketmate
+- Hosting: Vercel
+- Storage: Browser localStorage
+- Production dependency audit: 0 known vulnerabilities
+- Automated tests: 6 passed
+
+The deployed application uses deterministic fallback mode
+without exposing a private Gemini API key.
+
